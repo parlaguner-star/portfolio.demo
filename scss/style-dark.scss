@@ -1,0 +1,66 @@
+/* Template Name: Motos - Responsive Landing Template
+   Author: Shreethemes
+   Email: shreethemes@gmail.com
+   Website: http://www.shreethemes.in
+   Version: 1.2.0
+   Created: July 2025
+   File Description: Main Css file of the template
+
+/*********************************/
+/*         INDEX                 */
+/*================================
+ *     01.  Variables            *
+ *     02.  General              *
+ *     03.  Helper               *
+ *     04.  Bootstrap Custom     *
+ *     05.  Components           *
+ *     06.  Menu                 *
+ *     07.  Home / Landing       *
+ *     08.  About Us             *
+ *     09.  Blog                 *
+ *     11.  Countdown            *
+ *     12.  Features             *
+ *     13.  Testimonial          *
+ *     14.  Price                *
+ *     15.  Team                 *
+ *     16.  Contact              *
+ *     17.  Footer               *
+ *     18.  Switcher             *
+ ======================*/
+ 
+ /*********************************
+ *         Dark SCSS              *
+ *********************************
+ *     01.  Variables             *
+ *     02.  Bootstrap Custom      *
+ *     03.  Components            *
+ *     04.  General               *
+ *     05.  Helper                *
+ *     05.  Menu                  *
+ *     05.  Common                *
+ =================================*/
+
+@import "variables";
+@import "general";
+@import "helper";
+@import "bootstrap-custom";
+@import "components";
+@import "menu";
+@import "home";
+@import "blog";
+@import "features";
+@import "team";
+@import "testi";
+@import "work";
+@import "contact";
+@import "footer";
+@import "switcher";
+
+//Dark 
+@import "dark/variables";
+@import "dark/bootstrap-custom";
+@import "dark/components";
+@import "dark/general";
+@import "dark/helper";
+@import "dark/menu";
+@import "dark/common";

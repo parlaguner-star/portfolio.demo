@@ -1,0 +1,29 @@
+//
+// _menu.scss
+//
+
+/*********************************/
+/*         Menu                  */
+/*===============================*/
+.navbar {
+
+    .navbar-brand {
+        margin-left: 12px !important;
+        margin-right: auto !important;
+    }
+    @media (min-width: 992px) {
+        .navbar-nav {
+            &.ms-auto {
+                .nav-item {
+                    &:last-child {
+                        .nav-link {
+                            padding-left: 0;
+                            margin-left: 0;
+                            margin-right: auto;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

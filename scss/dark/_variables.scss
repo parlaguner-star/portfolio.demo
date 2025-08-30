@@ -1,0 +1,97 @@
+//
+// variables.scss
+//
+
+
+@import url('https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700|Roboto&display=swap');
+
+// Color variables
+$white:                     #1f2d3d;
+
+$primary:                   #8cb369; //6666FF //3f5fb8; //DDB892
+$blue:                      #6666FF; //3f5fb8; //DDB892
+$secondary:                 #5a6d90;
+$success:                   #52CC99;
+$warning:                   #FFBF66;
+$info:                      #66CCFF;
+$danger:                    #ee2f20;
+$dark:                      #ffffff; //3c4858
+$black:                     #161c2d;
+$muted:                     #9bacc4; //8492a6
+$light:                     #253649;
+
+// Gray
+$gray-100:                  #495057;
+$gray-200:                  #6c757d;
+$gray-300:                  #adb5bd;
+$gray-400:                  #ced4da;
+$gray-500:                  #dee2e6;
+$gray-600:                  #e9ecef;
+$gray-700:                  #f8f9fa;
+
+//Custom
+$footer:                    lighten($white, 5%);
+
+// Overlay
+$overlay:                   rgba($white, 0.7);
+$gradident-overlay:         rgba($primary, 0.6);
+$bg-overlay-white:          rgba($dark, 0.7);
+$bg-overlay-dark:           rgba($black, 0.75);
+
+// Body Background
+$body-color:                $black;
+$shadow:                    0 0 3px rgba($dark,.15);
+$shadow-lg:                 0 10px 25px rgba($dark, 0.15);
+$footer:                    lighten($black, 6%);
+
+// Base font
+$font-size-base:            15px;
+$font-size-menu:            13px;
+
+$font-family-base:          'Inter', sans-serif;
+$font-family-secondary:     'Inter', sans-serif;
+
+// Overlay
+$overlay:                   rgba($white, 0.75);
+$bg-overlay-white:          rgba($white, 0.5);
+$bg-gradient-primary:       linear-gradient(to left, darken($purple, 10%) 0%, darken($primary, 10%) 100%);
+$linear-gradient:           linear-gradient(to bottom, rgba($white, 0) 0%, rgba($white, 0.0) 50%, rgba($white, 0.3) 80%, rgba($white, 1) 100%);
+$linear-gradient-2:         linear-gradient(to bottom, rgba($white, 0) 0%, rgba($white, 0.3) 50%, rgba($white, 0.7) 75%, rgba($white, 1) 100%);
+$linear-gradient-3:         linear-gradient(to right, rgba($white, 1) 0%, rgba($white, 0.75) 25%, rgba($white, 0.5) 50%, rgba($white, 0.25) 75%, rgba($white, 0) 100%);
+$gradient-overlay:          linear-gradient(to bottom, rgba($white, 0) 0%, rgba($white, 0.5) 25%, rgba($white, 0.75) 50%, rgba($white, 1) 100%);
+$gradient-overlay-2:        linear-gradient(to bottom, rgba($white,0.5) 0%, rgba($white,0.6) 25%, rgba($white,0.7) 50%, rgba($white,0.8) 100%);
+$primary-gradient-overlay:  linear-gradient(to bottom, rgba($primary, 0) 0%, rgba($primary, 0.25) 25%, rgba($primary, 0.50) 50%, rgba($primary, 0.75) 75%, rgba($primary, 1) 100%);
+$gradient-white-overlay:    linear-gradient(to bottom, rgba($white, 0) 0%, rgba($white, 0) 25%, rgba($white, 0) 50%, rgba($white, 0.5) 100%);
+$card-overlay:              linear-gradient(to bottom, transparent 0%, transparent 25%, transparent 35%, rgba($white, 0.9) 100%);
+
+$colors: (
+    "primary": $primary,
+    "blue": $blue,
+    "secondary": $secondary,
+    "success": $success,
+    "warning": $warning,
+    "info": $info,
+    "danger": $danger,
+    "dark": $dark,
+    "muted": $muted,
+    "light": $light,
+    "footer": $footer
+);
+
+$heading-font-sizes: (
+    "h1, .fs-1": 42px,
+    "h2, .fs-2": 36px,
+    "h3, .fs-3": 30px,
+    "h4, .fs-4": 24px,
+    "h5, .fs-5": 18px,
+    "h6, .fs-6": 15px,
+);
+
+$display-font-sizes: (
+    "display-1": 80px,
+    "display-2": 72px,
+    "display-3": 64px,
+    "display-4": 56px,
+    "display-5": 48px,
+    "display-6": 40px,
+)

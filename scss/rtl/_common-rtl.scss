@@ -1,0 +1,310 @@
+//
+// common.scss
+//
+//About
+.interests-desc {
+    .hobbies {
+        &:before {
+            right: 55px !important;
+            left: auto;
+        }
+    }
+}
+
+//services
+.service-wrapper {
+    .big-icon {
+        left: 0 !important;
+        right: auto;
+    }
+}
+
+//Blog
+.sidebar {
+    .widget {
+        .widget-search, .searchform { 
+            input[type="text"] {
+                padding-left: 45px !important;
+                padding-right: auto;
+            }
+            input[type="submit"] {
+                right: auto;
+                left: 10px !important;
+            }
+        }
+        .widget-search {
+            .searchform:after {
+                left: 16px !important;
+                right: auto;
+            }
+        }
+        .post-recent {
+            .post-recent-content {
+                padding-right: 10px !important;
+                padding-left: auto;
+            }
+        }
+        .tagcloud {
+            > a {
+                margin: 5px 0px 5px 10px !important;
+            }
+        }
+    }
+}
+.section-title {
+    // .titles {
+    //     .title {
+    //         &.title-line {
+    //             &:after,
+    //             &:before {
+    //                 right: calc(50% - 45px) !important;
+    //             }
+    //             &:before {
+    //                 right: calc(50% + 17px) !important;
+    //             }
+    //         }
+    //     }
+    //     span {
+    //         right: calc(50% - 17px);
+    //     }
+    // }
+
+    .title-box {
+        &:after,
+        &:before {
+            left: 2px;
+            border-radius: 30px 0 30px 30px;
+            transform: rotate(45deg);
+            left: calc(50% - 1px);
+        }
+        &:before {
+            left: auto;
+            transform: rotate(225deg);
+        }
+    }    
+} 
+
+//Modern home
+.bg-modern {
+    &.bg-animation-right {
+        &:after {
+            left: 0px !important;
+            right: auto;
+            clip-path: polygon(0% 0%, 40% 0%, 65% 100%, 0% 100%) !important;
+        }
+    }
+}
+
+//Glitch Home
+.glitch-img {
+    right: 0 !important;
+    left: auto;
+} 
+
+//Creative Home
+.home-shape {
+    right: 0 !important;
+    left: auto;
+}
+
+//Index Classy
+.personal-hero {
+    &:before {
+        right: 0 !important;
+        left: 150px !important;
+    }
+}
+
+//Resume
+.timeline-page {
+    &:after {
+        right: 0;
+        left: -1px;
+    }
+    .timeline-item {
+        .date-label-left {            
+            float: left;
+            margin-left: 24px !important;
+            margin-right: auto;
+            &:after {                
+                left: -41px;
+                right: auto;
+            }
+
+            &:before {                
+                left: -50px;
+                right: auto;
+            }
+        }        
+        .duration-right {
+            float: right;
+            margin-right: 24px;
+            margin-left: auto;
+            &:after {                
+                right: -41px;
+                left: auto;
+            }
+
+            &:before {                
+                right: -50px;
+                left: auto;
+            }
+        }
+        .event {
+            &.event-description-right {
+                text-align: right;
+                margin-right: 24px;
+                margin-left: auto;
+            }
+            &.event-description-left {
+                text-align: left;
+                margin-left: 24px;
+                margin-right: auto;
+            }
+        }
+    }
+}
+
+@media (max-width: 575px) {
+    .timeline-page {
+        margin-right: 18px;
+        margin-left: auto;
+        .timeline-item {
+            .duration {
+                float: right !important;
+                margin-right: 30px !important;
+                margin-left: auto !important;
+                text-align: right !important;
+                &:after {
+                    right: -34px !important;                    
+                    left: auto !important;
+                }
+                &:before {
+                    right: -42px !important;                    
+                    left: auto !important;
+                }
+                .event {
+                    text-align: right !important;
+                    margin-right: 15px;
+                    margin-left: auto;
+                }
+            }
+            .event {
+                &.event-description-left,
+                &.event-description-right {
+                    text-align: right !important;
+                    margin: 0 30px 0 0  !important;
+                }
+            }
+        }
+    }
+}
+
+// work.scss
+
+.project {
+    .content {
+        right: 20px;
+        left: auto;
+    }
+    .icons {
+        right: auto;
+        left: 20px;
+    }
+}
+
+//Filter
+.container-filter {
+    .categories {
+        &.active,
+        &:hover {
+            &:after {
+                right: 0;
+                left: auto;
+            }
+        }
+    }
+}
+
+//Testimonial
+.tns-inner, .tns-nav, .swiper-slider-hero {
+    direction: ltr;
+}
+
+.tns-visually-hidden {
+    left: 0 !important;
+    visibility: hidden;
+}
+
+@media (max-width: 575px) {
+    .timeline-page {
+        margin-right: 18px !important;
+        margin-left: 0;
+        .timeline-item {
+            .duration {
+                float: right !important;
+                margin-left: 0 !important;
+                margin-right: 15px !important;
+                text-align: right !important;
+                &:after {
+                    right: -21px !important;
+                    left: auto;
+                }
+                .event {
+                    text-align: right !important;
+                    margin-right: 15px !important;
+                    margin-left: auto;
+                }
+            }
+            .event-description-left {
+                text-align: right !important;
+                margin-left: 0 !important;
+                margin-right: 15px !important;
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .cta-full {
+        .cta-full-content {
+            text-align: right !important;
+        }    
+    }
+
+    .bg-modern {
+        &.bg-animation-right {
+            &:after { 
+                clip-path: polygon(0% 0%, 30% 0%, 65% 100%, 0% 100%) !important;
+            }
+        }
+    }
+}
+
+//back-to-home
+.back-to-home {
+    left: 2%;
+    right: auto;
+}
+
+.form-check {
+    padding-right: 1.5em;
+    padding-left: auto;
+    .form-check-input {
+        float: right !important;
+        margin-right: -1.5em !important;
+        margin-left: auto;
+    }
+}
+
+//Subscribe form
+.subcribe-form {
+    input {
+        padding-left: 140px;
+        padding-right: 20px;
+    }
+    button {
+        left: 3px;
+        right: auto;
+    }
+}
